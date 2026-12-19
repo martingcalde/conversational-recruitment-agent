@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "fictional": true,
+  "faqs": [
+    {
+      "id": "screening_purpose",
+      "keywords": {
+        "en": ["screening interview", "initial screening", "purpose of the interview", "what is this interview"],
+        "es": ["entrevista inicial", "entrevista de selección", "entrevista de seleccion", "para qué es la entrevista", "propósito de la entrevista"]
+      },
+      "approved_text": {
+        "en": "This initial screening collects and confirms your details. Completing it is not a hiring decision or an offer.",
+        "es": "Esta entrevista inicial recopila y confirma tus datos. Terminarla no es una decisión de contratación ni una oferta."
+      }
+    },
+    {
+      "id": "shift_categories",
+      "keywords": {
+        "en": ["shift categories", "shift options", "which shifts", "what shifts", "types of shifts"],
+        "es": ["categorías de turnos", "opciones de turnos", "qué turnos", "cuáles turnos", "tipos de turnos"]
+      },
+      "approved_text": {
+        "en": "The screening uses morning, afternoon and night as shift categories. These categories do not specify exact hours or availability on every day.",
+        "es": "La entrevista utiliza mañana, tarde y noche como categorías de turno. Estas categorías no especifican horarios exactos ni disponibilidad todos los días."
+      }
+    },
+    {
+      "id": "orientation_guide",
+      "keywords": {
+        "en": ["orientation guide", "new employee orientation", "new starter orientation", "onboarding guide"],
+        "es": ["guía de orientación", "orientación para nuevos empleados", "orientación inicial", "guía de incorporación"]
+      },
+      "approved_text": {
+        "en": "In this fictional example, the orientation guide covers two topics: welcoming guests and workplace safety. Role-specific details may differ.",
+        "es": "En este ejemplo ficticio, la guía de orientación incluye dos temas: bienvenida a huéspedes y seguridad en el trabajo. Los detalles pueden variar según el puesto."
+      }
+    },
+    {
+      "id": "training_materials",
+      "keywords": {
+        "en": ["training", "training materials", "training resources", "staff training", "employee training"],
+        "es": ["formación", "capacitación", "materiales de formación", "recursos de formación", "formación del personal", "capacitación del personal"]
+      },
+      "approved_text": {
+        "en": "In this fictional example, training materials include a guest-service checklist and a safety guide; training needs depend on the role.",
+        "es": "En este ejemplo ficticio, los materiales de formación incluyen una lista de atención a huéspedes y una guía de seguridad; las necesidades dependen del puesto."
+      }
+    },
+    {
+      "id": "hotel_locations",
+      "keywords": {
+        "en": ["hotel locations", "hotel location", "where are your hotels", "where are the hotels", "where are the hotels located", "which cities have hotels", "which cities", "which cities does test hotels operate in", "where does test hotels operate", "hotels in Madrid", "hotels in Barcelona"],
+        "es": ["ubicaciones de los hoteles", "ubicación de los hoteles", "dónde están los hoteles", "dónde están sus hoteles", "dónde se encuentran los hoteles", "en qué ciudades hay hoteles", "en qué ciudades opera test hotels", "hoteles en Madrid", "hoteles en Barcelona"]
+      },
+      "approved_text": {
+        "en": "In this fictional example, hotel locations include Madrid and Barcelona. This does not guarantee that there are openings in either location.",
+        "es": "En este ejemplo ficticio, las ubicaciones de los hoteles incluyen Madrid y Barcelona. Esto no garantiza que haya vacantes en ninguna de las dos ciudades."
+      }
+    },
+    {
+      "id": "accessibility",
+      "keywords": {
+        "en": ["interview accommodation", "interview accommodations", "accessibility support", "accessible interview"],
+        "es": ["adaptación de la entrevista", "adaptaciones para la entrevista", "apoyo de accesibilidad", "entrevista accesible"]
+      },
+      "approved_text": {
+        "en": "In this fictional example, an interview accommodation could include receiving questions in writing. Individual arrangements need confirmation.",
+        "es": "En este ejemplo ficticio, una adaptación de la entrevista podría ser recibir las preguntas por escrito. Los ajustes individuales deben confirmarse."
+      }
+    },
+    {
+      "id": "interview_format",
+      "keywords": {
+        "en": ["interview format", "how does the interview work", "what happens during the interview", "interview questions"],
+        "es": ["formato de la entrevista", "cómo funciona la entrevista", "qué pasa durante la entrevista", "preguntas de la entrevista"]
+      },
+      "approved_text": {
+        "en": "The screening asks about your preferred role and location, experience, shift availability and earliest start date, as well as your name. You can review and confirm the collected details.",
+        "es": "La entrevista pregunta por tu nombre, puesto y ubicación preferidos, experiencia, disponibilidad de turnos y fecha de inicio más próxima. Puedes revisar y confirmar los datos recopilados."
+      }
+    },
+    {
+      "id": "correct_details",
+      "keywords": {
+        "en": ["correct my details", "change my details", "update my details", "correct my information", "change my answers"],
+        "es": ["corregir mis datos", "cambiar mis datos", "actualizar mis datos", "corregir mi información", "cambiar mis respuestas"]
+      },
+      "approved_text": {
+        "en": "You can request a correction to your screening details and review them before confirming. The interview state determines what has actually been recorded.",
+        "es": "Puedes solicitar una corrección de tus datos y revisarlos antes de confirmarlos. El estado de la entrevista determina qué se ha registrado realmente."
+      }
+    },
+    {
+      "id": "recruitment_stages",
+      "keywords": {
+        "en": ["recruitment stages", "recruitment process", "hiring stages", "hiring process", "selection process", "what are the next steps", "what happens after the interview", "what happens next"],
+        "es": ["etapas de selección", "etapas del proceso de selección", "proceso de selección", "etapas de contratación", "proceso de contratación", "cuáles son los siguientes pasos", "qué pasa después de la entrevista", "qué sucede después de la entrevista"]
+      },
+      "approved_text": {
+        "en": "In this fictional example, the recruitment stages covered are an initial screening and a review and confirmation of your details. No further step or job offer is guaranteed.",
+        "es": "En este ejemplo ficticio, las etapas de selección contempladas son una entrevista inicial y la revisión y confirmación de tus datos. No se garantiza ningún paso posterior ni una oferta de trabajo."
+      }
+    }
+  ]
+}
